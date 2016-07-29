@@ -13,7 +13,7 @@ Below are the tables
   + ts | datetime | #time stamp
   + trval | decimal(16,6)
 
-3.tr_ent2ebi_live_daily       # enterprise value to EBITDA
+3.tr_ent2ebi_daily       # enterprise value to EBITDA
   + pk | int | auto increment
   + ric | varchar(16)
   + ts | datetime | #time stamp
