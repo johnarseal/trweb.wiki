@@ -8,7 +8,7 @@
  - 1 Week Total Return
  - 1 Month Total Return
 
-## Web Presents (both live & dead)
+## Web Presents
 + Daily Price (both live & dead)
  - P/E ratio
  - Price To Cash Flow Per Share
