@@ -1,4 +1,5 @@
-## Database
+## Database & Excel
+The data is directly transitioned from excel to database. So their schema are the same.
 + Daily Price (both live & dead)
  - P/E ratio
  - Price To Cash Flow Per Share
