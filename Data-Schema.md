@@ -1,6 +1,6 @@
 ## Database & Excel
 The data is directly transitioned from excel to database. So their schema are the same.
-+ Daily Price (both live & dead)
++ __Daily Price (both live & dead)__
  - P/E ratio
  - Price To Cash Flow Per Share
  - Enterprise Value To EBITDA
@@ -9,8 +9,35 @@ The data is directly transitioned from excel to database. So their schema are th
  - 1 Week Total Return
  - 1 Month Total Return
 
++ __Annual Report (both live & dead)__
+ - Total Revenue
+ - Selling/General/Administrative Expense, Total
+ - Cost of Revenue, Total
+ - Net Income After Taxes
+ - Total Common Shares Outstanding
+ - Revenue
+ - Accounts Receivable - Trade, Net
+ - Accounts Payable
+ - Total Inventory
+ - Total Assets, Reported
+ - Total Current Assets
+ - Cash and Short Term Investments
+ - Accrued Expenses
+ - Total Long Term Debt
+ - Total Debt
+ - Total Equity
+ - Current Port. of LT Debt/Capital Leases
+ - Total Current Liabilities
+ - Current Ratio
+ - Property/Plant/Equipment, Total - Net
+ - Cash from Operating Activities
+ - Cash from Financing Activities
+ - Cash from Investing Activities
+ - Foreign Exchange Effects, Discrete
+ - Cash Dividends Paid
+
 ## Web Presents
-+ Daily Price (both live & dead)
++ __Daily Price (both live & dead)__
  - P/E ratio
  - Price To Cash Flow Per Share
  - Enterprise Value To EBITDA
