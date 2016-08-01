@@ -55,11 +55,12 @@
  - Monthly -2 ~ -12 Total Return (calculated from 1 Month Total Return)
 
 ### Annual Report (both live & dead)
-+ Income Statement
- - Revenue Growth (caculated from Total Revenue)
- - Selling/General/Administrative Expense, Total
- - Cost of Revenue, Total
- - Net Income After Taxes
++ __Income Statement__
+ - Revenue Growth (cal from Revenue, not total)
+ - SG&A  growth (cal from Selling/General/Administrative Expense, Total)
+ - Cost of revenue growth (cal from Cost of Revenue, Total)
+ - Net Income growth (cal from Net Income After Taxes)
+ - Cost of revenue/revenue (not total)
  - Total Common Shares Outstanding
  - Revenue
  - Accounts Receivable - Trade, Net
