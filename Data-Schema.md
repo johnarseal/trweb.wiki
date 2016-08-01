@@ -1,4 +1,5 @@
 ## Data Flow
+<embed type="image/svg+xml" src="https://github.com/johnarseal/trweb/blob/master/design/dataflow4.svg" />
 [[https://github.com/johnarseal/trweb/blob/master/design/dataflow.png]]
 
 
