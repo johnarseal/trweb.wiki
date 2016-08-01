@@ -41,6 +41,7 @@
  - Cash Dividends Paid
 
 ## Web Presents
+__Note__: Current = Total Current
 ### Daily Price (both live & dead)
  - P/E ratio
  - Price To Cash Flow Per Share
@@ -82,7 +83,7 @@
  - Cash and short term investment/current assets
  - (Total long term debt) or (total debt)/(total equity) or (total assets) (4 ratios)
  - Current portion of long term debt/total debt
- - Total liabilities/total assets
+ - __Total liabilities__/total assets
  - Current liabilities/current assets
  - (Current liabilities-current assets)/total assets
  - Property/Plant/Equipment growth/total assets
