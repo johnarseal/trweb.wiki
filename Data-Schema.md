@@ -60,14 +60,33 @@
  - SG&A  growth (cal from Selling/General/Administrative Expense, Total)
  - Cost of revenue growth (cal from Cost of Revenue, Total)
  - Net Income growth (cal from Net Income After Taxes)
- - Cost of revenue/revenue (not total)
- - SG&A /revenue (not total)
- - Net income /revenue (not total)
- - (Net income-operating cash flows)/(total assets, reported) or (revenue, not total) or (net income after taxes) or (total common shares oustanding)
+ - Cost of revenue/total revenue
+ - SG&A /total revenue
+ - Net income /total revenue
+ - (Net income-operating cash flows)/(total assets, reported) or (total revenue) or (net income after taxes) or (total common shares oustanding)
 
 + __Balance sheet__
- - Accounts Receivables/revenue (not total)
- - total Inventory/revenue (not total)
+ - Accounts Receivables/total revenue
+ - Total Inventory/total revenue
+ - Accounts Payable/total revenue
+ - Accrued expenses/total revenue
+ - Accounts Receivables/total assets
+ - Inventory/Total assets
+ - Accounts payable/Total Assets
+ - Accrued expenses/Total Assets
+ - Accounts Receivables/current assets
+ - Inventory/ current assets
+ - Accounts payable-accounts receivable
+ - Accounts payable-accounts receivable growth
+ - Cash and short term investment/total assets
+ - Cash and short term investment/current assets
+ - Total long term debt or total debt/stockholders’ equity or total assets (4 ratios)
+ - Current portion of long term debt/(total debt Total liabilities/total assets)
+ - Current liabilities/current assets
+ - (Current liabilities-current assets)/total assets
+ - Property/Plant/Equipment growth/total assets
+
+
  - Total Common Shares Outstanding
  - Revenue
  - Accounts Receivable - Trade, Net
