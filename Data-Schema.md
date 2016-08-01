@@ -56,7 +56,7 @@
 
 ### Annual Report (both live & dead)
 + __Income Statement__
- - Revenue Growth (cal from Revenue, not total)
+ - Revenue Growth (cal from total Revenue)
  - SG&A  growth (cal from Selling/General/Administrative Expense, Total)
  - Cost of revenue growth (cal from Cost of Revenue, Total)
  - Net Income growth (cal from Net Income After Taxes)
