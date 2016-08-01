@@ -81,7 +81,8 @@
  - Cash and short term investment/total assets
  - Cash and short term investment/current assets
  - (Total long term debt) or (total debt)/(total equity) or (total assets) (4 ratios)
- - Current portion of long term debt/(total debt Total liabilities/total assets)
+ - Current portion of long term debt/total debt
+ - Total liabilities/total assets
  - Current liabilities/current assets
  - (Current liabilities-current assets)/total assets
  - Property/Plant/Equipment growth/total assets
