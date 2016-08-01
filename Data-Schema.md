@@ -85,6 +85,15 @@
  - Current liabilities/current assets
  - (Current liabilities-current assets)/total assets
  - Property/Plant/Equipment growth/total assets
+ - Cash and short term investment/current liabilities
+ 
++ __Cash flow statement__
+ - Cash from Operating Activities growth
+ - Cash from Financing Activities growth
+ - Cash from Investing Activities growth
+ - Foreign exchange effects on cash
+ - Cash dividends paid/Cash and short term investment
+ - Cash dividends paid growth
 
 
  - Total Common Shares Outstanding
