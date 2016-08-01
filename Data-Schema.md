@@ -61,6 +61,13 @@
  - Cost of revenue growth (cal from Cost of Revenue, Total)
  - Net Income growth (cal from Net Income After Taxes)
  - Cost of revenue/revenue (not total)
+ - SG&A /revenue (not total)
+ - Net income /revenue (not total)
+ - (Net income-operating cash flows)/(total assets, reported) or (revenue, not total) or (net income after taxes) or (total common shares oustanding)
+
++ __Balance sheet__
+ - Accounts Receivables/revenue (not total)
+ - total Inventory/revenue (not total)
  - Total Common Shares Outstanding
  - Revenue
  - Accounts Receivable - Trade, Net
