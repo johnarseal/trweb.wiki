@@ -71,11 +71,11 @@
  - Accounts Payable/total revenue
  - Accrued expenses/total revenue
  - Accounts Receivables/total assets
- - Inventory/Total assets
+ - Total Inventory/Total assets
  - Accounts payable/Total Assets
  - Accrued expenses/Total Assets
  - Accounts Receivables/current assets
- - Inventory/ current assets
+ - Total Inventory/current assets
  - Accounts payable-accounts receivable
  - Accounts payable-accounts receivable growth
  - Cash and short term investment/total assets
