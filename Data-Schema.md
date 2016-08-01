@@ -1,3 +1,7 @@
+## Data Flow
+![](https://drive.google.com/open?id=0ByHUVfcNeKvQU2RiSkNvbGkwTGs)
+
+
 ## Database & Excel
 The data is directly transitioned from excel to database. So their schema are the same.
 + __Daily Price (both live & dead)__
