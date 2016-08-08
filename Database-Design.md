@@ -53,7 +53,7 @@ Below are the tables
   + sga_exp_tot | decimal(24,8) | # Selling/General/Administrative Expense, Total
   + cost_rev_tot | decimal(24,8) | # Cost of Revenue, Total
   + netinc_after_tax | decimal(24,8) | # Net Income After Taxes
-  + tot_common_share | decimal(24,8) | # Total Common Shares Outstanding
+  + tot_share_outstd | decimal(24,8) | # Total (Common+preferred) Shares Outstanding
   + revenue | decimal(24,8) 
   + acc_rec_trade | decimal(24,8) | # Accounts Receivable - Trade, Net
   + acc_pay | decimal(24,8) | # Accounts Payable
