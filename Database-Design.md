@@ -53,8 +53,8 @@ Below are the tables
   + sga_exp_tot | decimal(24,8) | # Selling/General/Administrative Expense, Total
   + cost_rev_tot | decimal(24,8) | # Cost of Revenue, Total
   + netinc_after_tax | decimal(24,8) | # Net Income After Taxes
-  + tot_share_outstd | decimal(24,8) | # Total (Common+preferred) Shares Outstanding
-  + revenue | decimal(24,8) 
+  + tot_com_share_ostd | decimal(24,8) | # Total common Shares Outstanding
+  + tot_pref_share_ostd | decimal(24,8) | # Total preferred Shares Outstanding
   + acc_rec_trade | decimal(24,8) | # Accounts Receivable - Trade, Net
   + acc_pay | decimal(24,8) | # Accounts Payable
   + tot_invent | decimal(24,8) | # Total Inventory
@@ -66,13 +66,13 @@ Below are the tables
   + tot_debt | decimal(24,8) | # Total Debt
   + tot_equity | decimal(24,8) | # Total Equity
   + cap_lease | decimal(24,8) | # Current Port. of LT Debt/Capital Leases
+  + tot_liability | decimal(24,8) | # Total Liabilities
   + tot_cur_liability | decimal(24,8) | # Total Current Liabilities
-  + cur_ratio | decimal(24,8) | # Current Ratio
   + tot_property | decimal(24,8) | # Property/Plant/Equipment, Total - Net
   + cash_operating | decimal(24,8) | # Cash from Operating Activities
   + cash_finance | decimal(24,8) | # Cash from Financing Activities
   + cash_invest | decimal(24,8) | # Cash from Investing Activities
   + foreign_exch | decimal(24,8) | # Foreign Exchange Effects, Discrete
-  + cash_divid_paid | decimal(24,8) | # Cash Dividends Paid
+  + cash_divid_paid | decimal(24,8) | # Total Cash Dividends Paid
 
 
